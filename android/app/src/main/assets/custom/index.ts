@@ -1,0 +1,15 @@
+export enum Fonts {
+    ROBOTO_REGULAR = 'Roboto-Regular',
+    ROBOTO_BOLD = 'Roboto-Bold',
+    ROBOTO_ITALIC = 'Roboto-Italic',
+    ROBOTO_LIGHT = 'Roboto-Light',
+    ROBOTO_MEDIUM = 'Roboto-Medium',
+    ROBOTO_THIN = 'Roboto-Thin',
+    COMFORTAA_BOLD = 'Comfortaa-Bold',
+    COMFORTAA_REGULAR = 'Comfortaa-Regular',
+    COMFORTAA_LIGHT = 'Comfortaa-Light',
+    GOTHICA1_REGULAR = 'Gothica1-Regular',
+    GOTHICA1_MEDIUM = 'Gothica1-Medium',
+    POPINS_REGULAR = 'Poppins-Regular',
+    POPINS_MEDIUM = 'Poppins-Medium',
+}
